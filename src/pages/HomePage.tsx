@@ -175,11 +175,11 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenQuote }) =
               {/* Action Buttons (Matching Template) */}
               <div className="pt-2 flex flex-wrap items-center justify-center lg:justify-start gap-5 sm:gap-7">
                 <button
-                  id="hero-get-started-btn"
-                  onClick={() => onNavigate('/contact')}
+                  id="hero-get-quote-btn"
+                  onClick={() => onNavigate('/quote')}
                   className="px-8 sm:px-9 py-3.5 sm:py-4 bg-gradient-to-r from-[#046BD2] to-[#15ace6] hover:from-[#0353a4] hover:to-[#0d99d1] active:scale-95 text-white font-extrabold text-xs sm:text-sm tracking-wider uppercase rounded-full shadow-xl shadow-sky-500/25 hover:shadow-sky-500/35 transition-all duration-200"
                 >
-                  GET STARTED
+                  GET A FREE QUOTE
                 </button>
 
                 <button
@@ -786,11 +786,11 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenQuote }) =
                 <button
                   onClick={() => {
                     setActivePortfolioModal(null);
-                    onNavigate('/contact');
+                    onNavigate('/quote');
                   }}
-                  className="px-5 py-2 bg-[#046BD2] text-white text-xs font-bold rounded-xl hover:bg-[#0353a4] transition-colors"
+                  className="px-5 py-2 bg-gradient-to-r from-[#046BD2] to-[#15ace6] text-white text-xs font-bold rounded-xl hover:from-[#0353a4] hover:to-[#0d99d1] transition-all"
                 >
-                  Contact Us
+                  Get a Free Quote
                 </button>
               </div>
             </div>

@@ -300,10 +300,10 @@ export const BlogListPage: React.FC<BlogListPageProps> = ({ onNavigate, onOpenQu
                   Get a free technical audit and strategy roadmap for your business website.
                 </p>
                 <button
-                  onClick={() => onNavigate('/contact')}
+                  onClick={() => onNavigate('/quote')}
                   className="w-full py-3 bg-gradient-to-r from-[#046BD2] to-[#15ace6] hover:from-[#0353a4] hover:to-[#0d99d1] font-bold text-xs rounded-xl shadow-md transition-all uppercase tracking-wider text-white"
                 >
-                  CONTACT US
+                  GET A FREE QUOTE
                 </button>
               </div>
             </div>

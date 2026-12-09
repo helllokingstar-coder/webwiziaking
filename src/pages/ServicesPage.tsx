@@ -222,10 +222,16 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({ onNavigate, onOpenQu
           <p className="text-sky-100 text-base sm:text-lg max-w-xl mx-auto leading-relaxed">
             Whether you require a custom business website, a WordPress redesign, an e-commerce store, or ongoing SEO services in Lahore, we are ready to assist.
           </p>
-          <div className="pt-2">
+          <div className="pt-2 flex flex-wrap items-center justify-center gap-4">
+            <button
+              onClick={() => onNavigate('/quote')}
+              className="px-9 py-4 bg-gradient-to-r from-[#046BD2] to-[#15ace6] hover:from-[#0353a4] hover:to-[#0d99d1] active:scale-95 text-white font-extrabold rounded-xl shadow-xl transition-all text-sm uppercase tracking-wider"
+            >
+              GET A FREE QUOTE
+            </button>
             <button
               onClick={() => onNavigate('/contact')}
-              className="px-9 py-4 bg-gradient-to-r from-[#046BD2] to-[#15ace6] hover:from-[#0353a4] hover:to-[#0d99d1] active:scale-95 text-white font-extrabold rounded-xl shadow-xl transition-all text-sm uppercase tracking-wider"
+              className="px-8 py-4 bg-white/10 hover:bg-white/20 border border-white/20 text-white font-bold rounded-xl transition-all text-sm uppercase tracking-wider"
             >
               CONTACT US
             </button>

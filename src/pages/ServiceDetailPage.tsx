@@ -162,12 +162,12 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
                 {service.overview}
               </p>
 
-              <div className="pt-2">
+              <div className="pt-2 flex flex-wrap items-center gap-4">
                 <button
-                  onClick={() => onNavigate('/contact')}
+                  onClick={() => onNavigate(`/quote?service=${encodeURIComponent(service.title)}`)}
                   className="px-8 py-3.5 bg-gradient-to-r from-[#046BD2] to-[#15ace6] hover:from-[#0353a4] hover:to-[#0d99d1] active:scale-95 text-white font-bold rounded-xl shadow-lg shadow-sky-500/25 transition-all inline-flex items-center space-x-2"
                 >
-                  <span>CONTACT US FOR {service.title.toUpperCase()}</span>
+                  <span>GET A FREE QUOTE FOR {service.title.toUpperCase()}</span>
                   <ArrowRight className="w-4 h-4" />
                 </button>
               </div>
@@ -368,16 +368,16 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
           </p>
           <div className="pt-2 flex flex-wrap items-center justify-center gap-4">
             <button
-              onClick={() => onNavigate('/contact')}
+              onClick={() => onNavigate(`/quote?service=${encodeURIComponent(service.title)}`)}
               className="px-8 py-3.5 bg-gradient-to-r from-[#046BD2] to-[#15ace6] hover:from-[#0353a4] hover:to-[#0d99d1] font-bold rounded-xl shadow-lg transition-all text-sm uppercase tracking-wider text-white"
             >
-              CONTACT US
+              GET A FREE QUOTE
             </button>
             <button
-              onClick={() => onNavigate('/services')}
+              onClick={() => onNavigate('/contact')}
               className="px-8 py-3.5 bg-white/10 hover:bg-white/20 border border-white/20 text-white font-bold rounded-xl transition-all text-sm uppercase tracking-wider"
             >
-              EXPLORE ALL SERVICES
+              CONTACT US
             </button>
           </div>
         </div>

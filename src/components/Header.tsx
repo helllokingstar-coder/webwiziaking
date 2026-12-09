@@ -232,14 +232,14 @@ export const Header: React.FC<HeaderProps> = ({
               <Search className="w-5 h-5" />
             </button>
 
-            {/* "CONTACT US" Primary CTA Button */}
+            {/* "GET A FREE QUOTE" Primary CTA Button */}
             <button
-              id="header-contact-btn"
-              onClick={() => onNavigate('/contact')}
-              className="relative inline-flex items-center justify-center px-6 py-2.5 text-sm font-bold text-white bg-gradient-to-r from-[#046BD2] to-[#15ace6] rounded-xl hover:from-[#0353a4] hover:to-[#0d99d1] active:scale-95 transition-all shadow-md shadow-sky-500/25 hover:shadow-lg hover:shadow-sky-500/35 focus:outline-none focus:ring-2 focus:ring-[#046BD2] focus:ring-offset-2"
+              id="header-quote-btn"
+              onClick={() => handleLinkClick('/quote')}
+              className="relative inline-flex items-center justify-center px-5.5 py-2.5 text-xs sm:text-sm font-extrabold text-white bg-gradient-to-r from-[#046BD2] to-[#15ace6] rounded-xl hover:from-[#0353a4] hover:to-[#0d99d1] active:scale-95 transition-all shadow-md shadow-sky-500/25 hover:shadow-lg hover:shadow-sky-500/35 focus:outline-none focus:ring-2 focus:ring-[#046BD2] focus:ring-offset-2 whitespace-nowrap"
             >
-              <span>CONTACT US</span>
-              <ArrowRight className="w-4 h-4 ml-2" />
+              <span>GET A FREE QUOTE</span>
+              <ArrowRight className="w-4 h-4 ml-1.5" />
             </button>
           </div>
 
@@ -324,14 +324,14 @@ export const Header: React.FC<HeaderProps> = ({
             {/* Mobile Bottom Actions */}
             <div className="pt-6 mt-6 border-t border-slate-100 space-y-4">
               <button
-                id="mobile-drawer-contact-btn"
+                id="mobile-drawer-quote-btn"
                 onClick={() => {
                   setIsMobileMenuOpen(false);
-                  onNavigate('/contact');
+                  onNavigate('/quote');
                 }}
                 className="w-full py-3.5 bg-gradient-to-r from-[#046BD2] to-[#15ace6] text-white font-bold rounded-xl shadow-lg shadow-sky-500/30 flex items-center justify-center space-x-2"
               >
-                <span>CONTACT US</span>
+                <span>GET A FREE QUOTE</span>
                 <ArrowRight className="w-4 h-4" />
               </button>
 

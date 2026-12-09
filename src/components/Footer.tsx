@@ -150,6 +150,15 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                   <span>Contact Us</span>
                 </button>
               </li>
+              <li>
+                <button
+                  onClick={(e) => handleLink(e, '/quote')}
+                  className="text-[#15ace6] hover:text-white font-bold transition-colors flex items-center space-x-2 group text-left"
+                >
+                  <ArrowRight className="w-3.5 h-3.5 text-[#15ace6] group-hover:translate-x-1 transition-transform" />
+                  <span>Get a Free Quote</span>
+                </button>
+              </li>
             </ul>
           </div>
 

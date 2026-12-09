@@ -124,12 +124,20 @@ export const SearchModal: React.FC<SearchModalProps> = ({
         description: 'Our mission, vision, core values, and Lahore engineering team.'
       });
     }
-    if ('contact us phone email address lahore map office quote'.includes(q)) {
+    if ('contact us phone email address lahore map office'.includes(q)) {
       matched.push({
         title: 'Contact Webwizia',
         category: 'Page',
         href: '/contact',
         description: 'Office # 5, Brother Plaza, Hall Road, Lahore. Phone: 00923036346909.'
+      });
+    }
+    if ('quote free pricing cost estimate proposal budget'.includes(q)) {
+      matched.push({
+        title: 'Get a Free Quote',
+        category: 'Page',
+        href: '/quote',
+        description: 'Request a transparent, no-obligation project proposal with custom pricing within 2 hours.'
       });
     }
 

@@ -455,10 +455,10 @@ export const BlogPostPage: React.FC<BlogPostPageProps> = ({ post, onNavigate, on
                 Get a free technical audit and strategy roadmap for your business website.
               </p>
               <button
-                onClick={() => onNavigate('/contact')}
+                onClick={() => onNavigate('/quote')}
                 className="w-full py-3.5 rounded-xl bg-gradient-to-r from-[#046BD2] to-[#15ace6] hover:from-[#0353a4] hover:to-[#0d99d1] text-white font-extrabold text-xs uppercase tracking-wider shadow-lg shadow-sky-500/25 transition-all mt-6 text-center block active:scale-95"
               >
-                CONTACT US
+                GET A FREE QUOTE
               </button>
             </div>
           </div>

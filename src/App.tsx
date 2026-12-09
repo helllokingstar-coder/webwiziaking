@@ -11,6 +11,7 @@ import { ServiceDetailPage } from './pages/ServiceDetailPage';
 import { BlogListPage } from './pages/BlogListPage';
 import { BlogPostPage } from './pages/BlogPostPage';
 import { ContactPage } from './pages/ContactPage';
+import { QuotePage } from './pages/QuotePage';
 import { PrivacyPolicyPage, TermsPage } from './pages/LegalPages';
 import { servicesData } from './data/servicesData';
 import { blogPosts } from './data/blogData';
@@ -56,8 +57,10 @@ export default function App() {
   const handleOpenQuote = (serviceName?: string) => {
     if (serviceName) {
       setQuoteDefaultService(serviceName);
+      handleNavigate(`/quote?service=${encodeURIComponent(serviceName)}`);
+    } else {
+      handleNavigate('/quote');
     }
-    setIsQuoteOpen(true);
   };
 
   // Route matching logic
@@ -146,6 +149,15 @@ export default function App() {
       return (
         <ContactPage 
           onNavigate={handleNavigate} 
+        />
+      );
+    }
+
+    if (cleanPath === '/quote' || cleanPath === '/get-a-quote') {
+      return (
+        <QuotePage 
+          onNavigate={handleNavigate} 
+          defaultService={quoteDefaultService}
         />
       );
     }
